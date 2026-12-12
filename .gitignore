@@ -1,0 +1,25 @@
+# Build outputs and local data
+/build/
+/out/
+/data/
+*.itch
+*.gz
+*.jsonl
+__pycache__/
+*.pyc
+.env
+.env.*
+
+# Local development
+/.worktrees/
+/worktrees/
+.agents/
+.codex/
+AGENTS.md
+/skills/
+/plans/
+/specs/
+/docs/development-workflow.md
+*design.md
+*plan.md
+*spec.md

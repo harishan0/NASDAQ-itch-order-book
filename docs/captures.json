@@ -1,0 +1,48 @@
+{
+  "format": "Nasdaq TotalView-ITCH 5.0 BinaryFILE",
+  "symbol": "AAPL",
+  "selected_mutation_range": {"begin_zero_based": 10000, "count": 50000},
+  "captures": [
+    {
+      "workload": "tuning",
+      "session_date": "2019-12-30",
+      "url": "https://emi.nasdaq.com/ITCH/Nasdaq%20ITCH/12302019.NASDAQ_ITCH50.gz",
+      "archive_bytes": 3524013057,
+      "prefix_byte_range_inclusive": [0, 268435455],
+      "prefix_sha256": "b8ed4553f3335ec6b09a1332e06b77edbf33f2a73d590690874372a6d45ca378",
+      "binaryfile_sha256": "b6bf2dceeadbfee3166aeabd7cdf3b209ab1c48dbc285f7e58f71acebc32ef08",
+      "binaryfile_bytes": 665962864,
+      "discarded_partial_frame_bytes": 10,
+      "last_timestamp_ns": 34928406884094,
+      "session_complete": false,
+      "frames": 20662849,
+      "applied_mutations": 134888,
+      "stock_locate": 13,
+      "benchmark_first_frame_one_based": 8298537,
+      "benchmark_last_frame_one_based": 12537967,
+      "benchmark_first_timestamp_ns": 34225114799367,
+      "benchmark_last_timestamp_ns": 34482000698611
+    },
+    {
+      "workload": "held-out",
+      "session_date": "2019-07-30",
+      "url": "https://emi.nasdaq.com/ITCH/Nasdaq%20ITCH/07302019.NASDAQ_ITCH50.gz",
+      "archive_bytes": 3662140094,
+      "prefix_byte_range_inclusive": [0, 268435455],
+      "prefix_sha256": "88f632e699cfc5971f5439a566ea67b3b76d117794b7167812569b44f51d8fba",
+      "binaryfile_sha256": "a48fc5f630f9044ea93a658b9078e023eb6cbec49323eeee969bf83e04c85e3b",
+      "binaryfile_bytes": 676490424,
+      "discarded_partial_frame_bytes": 20,
+      "last_timestamp_ns": 34648278297911,
+      "session_complete": false,
+      "frames": 21063459,
+      "applied_mutations": 66852,
+      "stock_locate": 14,
+      "benchmark_first_frame_one_based": 11440309,
+      "benchmark_last_frame_one_based": 19082288,
+      "benchmark_first_timestamp_ns": 34205179966430,
+      "benchmark_last_timestamp_ns": 34560258437811
+    }
+  ],
+  "checksum_verification": "Both published full-archive checksum endpoints returned HTTP 404. SHA-256 identifies each downloaded prefix and the corresponding decompressed BinaryFILE."
+}
